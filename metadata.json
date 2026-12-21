@@ -1,0 +1,6 @@
+{
+  "name": "JECRC CampusVault",
+  "description": "Peer-to-peer campus rental marketplace and RTU exam rescue portal for JECRC students, powered by Snowflake SQL REST API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
