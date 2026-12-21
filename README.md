@@ -1,20 +1,73 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# JECRC CampusVault
 
-# Run and deploy your AI Studio app
+**JECRC CampusVault**is a student-focused digital platform designed to simplify everyday college life by bringing useful campus services and solutions together in one place.
 
-This contains everything you need to run your app locally.
+## Key Features
 
-View your app in AI Studio: https://ai.studio/apps/856f16b1-f2ea-4626-8a9f-5204ba6e82bb
+- **Campus Services:** A centralized platform for accessing useful campus-related services.
+- **AI-Powered Assistance:** Integration with Google Gemini API for AI-based assistance.
+- **Student-Friendly Dashboard:** A simple and accessible interface designed for college students.
 
-## Run Locally
+## Tech Stack
 
-**Prerequisites:**  Node.js
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Node.js
+- Express.js
+- Google Gemini API
 
+## Live Demo
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+**Visit JECRC CampusVault** URL: https://jecrc-campusvault.onrender.com
+
+## Getting Started
+
+### Prerequisites
+- Node.js
+- npm
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/sainiAshish-create/JECRC-CampusVault.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd JECRC-CampusVault
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Create a `.env.local` file in the project root and add your Gemini API key:
+
+   ```env
+   GEMINI_API_KEY=AQ.Ab8RN6KaCMpurc0NvesXEdDlI6axB0QyTj1Hp7Yk3ZKZ4CrfjA
+   ```
+
+5. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+## Project Repository
+
+[GitHub – JECRC CampusVault](https://github.com/sainiAshish-create/JECRC-CampusVault)
+
+## Demo Video Link:
+(https://drive.google.com/file/d/1aF8zig-w_1osPHZFXA60LVCf1rtcfu1r/view?usp=drivesdk)
+
+## Hackathon
+
+Developed for **HackDay'26 – JECRC Foundation, Jaipur**.
+
